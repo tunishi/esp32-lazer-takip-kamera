@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"name": "python_takip",
+			"path": "./python_takip"
+		},
+		{
+			"name": "turret",
+			"path": "."
+		}
+	],
+	"settings": {}
+}
