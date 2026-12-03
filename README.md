@@ -8,7 +8,7 @@ and switches the laser.
 <!-- TODO: photo of the turret -->
 <!-- TODO: GIF of the tracking window following a target -->
 
-> The standalone, camera-free ESP32 variant lives in [esp32-lazer-takip](LINK).
+> The standalone, camera-free ESP32 variant lives in [esp32-lazer-takip](https://github.com/tunishi/esp32-lazer-takip).
 
 ## How it works
 
